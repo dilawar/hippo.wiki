@@ -1,6 +1,6 @@
-1. I need to change a confirmed booking (of a public Talks/Seminar)?
+# I need to change a confirmed booking (of a public Talks/Seminar)?
 
 If the talk is already confirmed, then you need to contact academic admin or deans office. These instructions are for them.
 
-1. Go to _Home Page_ -> _Academic Admin_ -> _Manage talks/seminar_. Then search for the talk. In front of the talk, you will find the booking. There is 'Cancel' button to cancel the booked event. 
+1. Go to __Home Page__ -> __Academic Admin__ -> __Manage talks/seminar__. Then search for the talk. In front of the talk, you will find the booking. There is 'Cancel' button to cancel the booked event. 
 2. After the previous booking is cancelled, both the users and admin can create a new booking request.  
