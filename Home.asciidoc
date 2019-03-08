@@ -2,5 +2,5 @@ Welcome to the NCBS’s Hippo wiki!
 
 :toc:
 
-link:FAQ.asciidoc[FAQ]
+link:FAQ[FAQ]
 
