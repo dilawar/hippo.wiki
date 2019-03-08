@@ -1,6 +1,7 @@
 Welcome to the NCBS’s Hippo wiki!
 
-{empty}[[FAQ]]
+
+link:FAQ[FAQ]
 
 :toc:
 
