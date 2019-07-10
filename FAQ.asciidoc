@@ -59,18 +59,30 @@ title.  If it is not already scheduled, you can schedule it by clicking on
 
 = How to create a general booking request?
 
-Click QuickBook on the top-right corner to create your booking.
-You will be asked for date, start time, and end time. And other optional information. click on 
-to see the available venues for given date/time. Press
-in front of your preferred venue, you will be asked for details of your booking. Please make sure you fill it under the right CLASS (e.g. THESIS SEMINAR, LAB MEETING, TALK etc. ).
-Once a request is made, your slot/venue is blocked and an email has been sent your way. If you are importing work emails into other email accounts such as google, please check your spam folder also.
-Wait for someone from Hippo admins to confirm your request. You will receive confirmation/rejection email after approval/disapproval.
-Recurrent bookings can be created by filling the repeat pattern in your request, which would be for a maximum of 6 months period. You will receive an email alert to renew your booking, 5 to 7 days in advance before your last event expires.
+Click QuickBook on the top-right corner to create your booking.  You will be
+asked for date, start time, and end time. And other optional information. click
+on to see the available venues for given date/time. Press in front of your
+preferred venue, you will be asked for details of your booking. Please make sure
+you fill it under the right CLASS (e.g. THESIS SEMINAR, LAB MEETING, TALK etc.
+).  Once a request is made, your slot/venue is blocked and an email has been
+sent your way. If you are importing work emails into other email accounts such
+as google, please check your spam folder also.  Wait for someone from Hippo
+admins to confirm your request. You will receive confirmation/rejection email
+after approval/disapproval.  Recurrent bookings can be created by filling the
+repeat pattern in your request, which would be for a maximum of 6 months period.
+You will receive an email alert to renew your booking, 5 to 7 days in advance
+before your last event expires.
 
 = How to cancel or edit booking request/event?
 
-To edit or cancel request, click on My Home on the top right corner and follow My booking requests.
-To edit or cancel officially confirmed events, click on My Home on the top right corner and follow My booked events.
+To edit or cancel request, click on My Home on the top right corner and follow
+My booking requests. 
 
-All the booked events can be viewed here.
+image:./images/faq_go_to_link_to_edit.png[image]
+
+All of your bookings should be visible here. To cancel a request or confirmed 
+booking, click on button infront of a particular booking. You can also
+modify/cancel the whole group.
+
+image:./images/faq_cancel_private_events.png[image]
 
