@@ -75,13 +75,13 @@ before your last event expires.
 
 = How to cancel or edit booking request/event?
 
-To edit or cancel request, click on My Home on the top right corner and follow
-My booking requests. 
+To edit or cancel a request or a confirmed booking, click 'My Home' (on top
+right corner box) then on 'Manage My Private Events'.
 
 image:./images/faq_go_to_link_to_edit.png[image]
 
-All of your bookings should be visible here. To cancel a request or confirmed 
-booking, click on button infront of a particular booking. You can also
+All of your bookings should be visible on this page. To cancel a request or
+a confirmed booking, click on the button infront of a particular row. You can also
 modify/cancel the whole group.
 
 image:./images/faq_cancel_private_events.png[image]
